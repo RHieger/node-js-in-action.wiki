@@ -6,6 +6,6 @@ This repository contains all coursework associated with **_NodeJS in Action, 2nd
 
 As I progress through the book, I will be adding links to resources in the following categories:
 
-===
+***
 
 [Return to Repository Index](https://github.com/RHieger/node-js-in-action)
